@@ -1,0 +1,761 @@
+@font-face {
+    font-family: 'pretendard';
+    src: url(/font/PretendardVariable.ttf) format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+}
+@font-face {
+    font-family: 'peartoucan';
+    src: url(/font/PearToucan-Regular.ttf) format('truetype');
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0 auto;
+    font-family: 'pretendard';
+    background-color: #e9ecef;
+}
+.mobile-only {
+    display: none;
+}
+.header {
+    display: flex;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    height: 68px;
+    margin: 0 auto;
+    padding: 18px 96px 18px 80px;
+    background-color: #ffffff;
+}
+.logo img {
+    display: block;
+    width: 170px;
+}
+.menu {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    gap: 64px;
+    list-style: none;
+}
+.menu li:first-child {
+    margin-left: auto;
+}
+.menu li:last-child {
+    margin-left: auto;
+}
+a {
+    font-size: 18px;
+    font-family: 'pretendard';
+    font-weight: 300;
+    text-decoration: none;
+    color: #333;
+    cursor: pointer;
+}
+.hamburger {
+    display: none;
+    background: #fff;
+    border: 0;
+    color: #334155;
+    font-size: 24px;
+    cursor: pointer;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 800px;
+}
+.portfolio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.portfolio h3 {
+    margin: 108px 0 60px 0;
+    font-size: 128px;
+    font-family: 'peartoucan';
+    color: #333;
+}
+.portfolio p {
+    margin:0 0 52px 0;
+    font-size: 16px;
+    font-weight: 300;
+    text-align: center;
+    color: #778da9;
+    line-height: 1em;
+}
+.portfolio span {
+    font-size: 14px;
+}
+.swiper {
+    display: flex;
+    max-width: 1440px;
+    gap: 20px;
+    width: 100%;
+}
+.swiper-slide {
+    width: 100%;
+    height: auto;
+    background-color: lightgray;
+}
+.swiper-slide img {
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+.tab-btn {
+    font-family: 'pretendard';
+    font-size: 18px;
+    font-weight: 300;
+    color: #333;
+    cursor: pointer;
+}
+.tab-btn.active {
+    font-size: 18px;
+    font-weight: 600;
+    color: #778da9;
+}
+.panel {
+    display: none;
+}
+.panel.active {
+    display: block;
+    animation: fadeUp 0.4s;
+}
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.about {
+    display: flex;
+    flex-direction: column;
+    padding: 100px 104px 80px 104px;
+    width: 100%;
+    height: auto;
+}
+.about>p {
+    margin: 0 0 48px 0;
+    font-family: 'peartoucan';
+    font-size: 40px;
+    color: #4a607a;
+}
+.profil {
+    display: flex;
+    width: 100%;
+    margin-bottom: 72px;
+}
+.profil-img img {
+    display: block;
+    width: 280px;
+}
+.info {
+    width: 100%;
+    margin: 0 36px;
+}
+.name {
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 600;
+}
+.major {
+    margin: 12px 0;
+    font-size: 28px;
+}
+.university {
+    margin: 8px 0 140px 0;
+    text-align: end;
+    font-size: 20px;
+    font-weight: 300;
+    color: #778da9;
+}
+.field {
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px;
+}
+.field p {
+    margin: 0;
+    background-color: rgb(182, 23, 75, 0.8);
+    color: #e9ecef;
+    padding: 12px 16px;
+    font-size: 20px;
+    font-weight: 300;
+    border-radius: 32px;
+}
+.intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 0 24px 24px 24px;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 24px rgba(119, 141, 169, 0.1);
+}
+.intro h4{
+    margin: 0;
+    font-family: 'peartoucan';
+    font-size: 24px;
+    margin: 0;
+}
+.intro p {
+    margin: 0;
+    font-family: 'pretendard';
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.3em;
+    text-align: end;
+}
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 0 auto;
+    padding: 64px 28px;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    font-family: 'peartoucan';
+}
+.skills-h3 {
+    font-family: 'peartoucan';
+    font-size: 40px;
+    color: #4a607a;
+    text-align: center;
+    padding-top: 110px;
+    margin: 0;
+}
+.tools {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    width: 100%;
+}
+.tools p {
+    margin: 8px;
+    font-size: 18px;
+    font-family: 'pretendard';
+}
+.graphic, .design, .coding, .language {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    flex: 1;
+    padding: 32px 28px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 24px rgba(119, 141, 169, 0.1);
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+.graphic:hover, .design:hover, .coding:hover, .language:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 12px rgba(119, 141, 169, 0.3);
+}
+.graphic h3, .design h3, .coding h3, .language h3 {
+    margin: 0 auto;
+    font-size: 28px;
+    font-weight: 600;
+    color: #778da9;
+}
+.icon-logo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.icon-logo img {
+    display: block;
+    width: 48px;
+}
+.project {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    height: auto;
+    padding: 100px 80px 60px 80px;
+}
+.project img {
+    width: 100%;
+}
+.project>p {
+    margin: 0 0 48px 0;
+    font-size: 36px;
+    text-align: center;
+    font-family: 'peartoucan';
+}
+.has-sub {
+    position: relative;
+    width: fit-content;
+    list-style: none;
+    font-family: 'peartoucan';
+    margin: 0 auto;
+}
+.has-sub > a,
+.has-sub > button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 24px;
+    border-radius: 999px;
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(182, 23, 75, 0.8);
+    text-decoration: none;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.65);
+    box-shadow: 0 4px 14px rgba(119, 141, 169, 0.14);
+    transition: all 0.2s ease;
+}
+.has-sub > a:hover,
+.has-sub > button:hover,
+.has-sub.open > a,
+.has-sub.open > button {
+    background: rgb(182, 23, 75, 0.8);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(119, 141, 169, 0.14);
+}
+.has-sub .fa-folder-open {
+    display: none;
+}
+.has-sub.open .fa-folder-closed {
+    display: none;
+}
+.has-sub.open .fa-folder-open {
+    display: inline-block;
+}
+.has-sub > .toggle .arrow {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+.has-sub.open > .toggle .arrow {
+    transform: rotate(-90deg);
+}
+.sub {
+    display: none;
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    left: calc(100% + 12px);
+    min-width: 190px;
+    white-space: nowrap;
+    list-style: none;
+    padding: 8px;
+    border-radius: 16px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 12px 28px rgba(119, 141, 169, 0.2);
+}
+.sub a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #334155;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+.sub a:hover {
+    background: rgba(119, 141, 169, 0.14);
+    color: #4a607a;
+    font-size: 16px;
+    font-weight: 600;
+}
+.has-sub.open .sub {
+    display: flex;
+    gap: 6px;
+}
+.project-head {
+    padding: 100px 24px 12px 24px;
+}
+.project-head h3 {
+    margin: 0;
+    font-family: 'peartoucan';
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+}
+.project-head span {
+    margin: 0 8px 0 0;
+    font-size: 36px;
+    font-weight: 700;
+    color: #778da9;
+}
+.project-head p {
+    margin: 24px 0 8px 0;
+    font-size: 24px;
+    font-weight: 400;
+    color: #333;
+}
+.head-title {
+    display: flex;
+    justify-content: space-between;
+}
+.head-title p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: #778da9;
+}
+.project-info {
+    display: flex;
+    gap: 32px;
+    padding: 24px;
+}
+.project-info h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+}
+.project-info p {
+    margin: 12px 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+.duration, .Tool {
+    border-right: 2px solid rgba(119, 141, 169, 0.3);
+    padding-right: 32px;
+}
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    padding: 60px 104px;
+}
+.contact>p {
+    margin: 24px 0;
+    font-size: 32px;
+    font-family: 'peartoucan';
+}
+.tel, .mail {
+    display: flex;
+}
+.tel p, .mail p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 300;
+    color: #333;
+}
+.mail p {
+    letter-spacing: 0.5px;
+}
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 200px;
+    padding: 40px 80px;
+    background-color: #778da9;
+}
+.footer p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+}
+
+@media (max-width: 375px) {
+    .mobile-only {
+        display: inline;
+    }
+    .navbar {
+        justify-content: space-between;
+        height: 52px;
+        padding: 12px 20px;
+    }
+    .logo img {
+        width: 120px;
+    }
+    .menu {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 12px 28px 20px 28px;
+        background: #fff;
+    }
+    .menu li:first-child {
+        margin-left: 0;
+    }
+    .menu li:last-child {
+        margin-left: 0;
+    }
+    a {
+        font-size: 16px;
+    }
+    .hamburger {
+        display: block;
+    }
+    .navbar.open .menu {
+        display: flex;
+    }
+    .hero {
+        height: auto;
+    }
+    .portfolio h3 {
+        margin: 60px 0 40px 0;
+        font-size: 48px;
+    }
+    .portfolio p {
+        margin:0 0 32px 0;
+        font-size: 12px;
+        font-weight: 200;
+    }
+    .portfolio span {
+        font-size: 12px;
+    }
+    .tab-btn {
+        display: flex;
+        justify-content: center;
+        font-size: 16px;
+    }
+    .tab-btn.active {
+        font-size: 16px;
+        font-weight: 500;
+    }
+    .panel {
+        display: none;
+    }
+    .panel.active {
+        display: block;
+        animation: fadeUp 0.4s;
+    }
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+    .about {
+        padding: 72px 28px 0 28px;
+    }
+    .about>p {
+        margin: 0 0 24px 0;
+        font-size: 24px;
+        text-align: center;
+        letter-spacing: 6px;
+    }
+    .profil {
+        flex-direction: column;
+        margin-bottom: 12px;
+    }
+    .profil-img {
+        width: 200px;
+        height: 250px;
+        margin: 0 auto;
+    }
+    .profil-img img {
+        width: 200px;
+    }
+    .info {
+        margin: 18px 0;
+    }
+    .name {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        text-align: center;
+    }
+    .major {
+        margin: 8px 0;
+        font-size: 16px;
+        text-align: center;
+    }
+    .university {
+        margin: 16px 0;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 200;
+    }
+    .field {
+        justify-content: center;
+        gap: 8px;
+    }
+    .field p {
+        margin: 8px 0;
+        padding: 8px 12px;
+        font-size: 12px;
+        border-radius: 28px;
+    }
+    .intro {
+        align-items: flex-start;
+        gap: 12px;
+        max-width: 280px;
+        margin: 20px 0;
+        margin: 0 auto;
+        padding: 24px 28px;
+    }
+    .intro h4{
+        font-size: 18px;
+        margin: 0 auto;
+    }
+    .self-intro {
+        width: 100%;
+    }
+    .intro p {
+        font-size: 14px;
+        line-height: 1.5em;
+        text-align: center;
+    }
+    .skills {
+        flex-direction: column;
+        gap: 20px;
+        max-width: 360px;
+        padding: 12px 40px 0 40px;
+    }
+    .skills-h3 {
+        font-size: 24px;
+        padding: 72px 0 20px 0;
+    }
+    .tools {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .tools p {
+        font-size: 15px;
+    }
+    .graphic, .design, .coding, .language {
+        gap: 18px;
+        padding: 20px 24px;
+        border-radius: 20px;
+    }
+    .graphic h3, .design h3, .coding h3, .language h3 {
+        font-size: 22px;
+    }
+    .icon-logo img {
+        width: 32px;
+    }
+    .project {
+        gap: 12px;
+        padding: 68px 32px 0 32px;
+    }
+    .project>p {
+        margin: 0 0 24px 0;
+        font-size: 24px;
+    }
+    .has-sub > a,
+    .has-sub > button {
+        padding: 12px 20px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .has-sub.open > .toggle .arrow {
+        transform: rotate(180deg);
+    }
+    .sub {
+        transform: translateX(-50%);
+        top: calc(100% + 8px);
+        left: 110%;
+        min-width: 100px;
+        padding: 8px;
+        margin: 0;
+    }
+    .sub a {
+        padding: 6px 10px;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .sub a:hover {
+        font-size: 12px;
+    }
+    .has-sub.open .sub {
+        flex-direction: column;
+        gap: 4px;
+    }
+    .project-head {
+        padding: 58px 12px 0 12px;
+    }
+    .project-head h3 {
+        font-size: 20px;
+    }
+    .project-head span {
+        font-size: 24px;
+    }
+    .project-head p {
+        margin: 28px 0 16px 0;
+        font-size: 16px;
+        font-weight: 500;
+        text-align: center;
+    }
+    .head-title {
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+    .head-title p {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .project-info {
+        flex-direction: column;
+        gap: 6px;
+        padding: 0
+    }
+    .project-info h4 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .project-info p {
+        margin: 8px 0;
+        font-size: 12px;
+        font-weight: 300;
+    }
+    .duration, .Tool, .description {
+        border-right: none;
+        border-bottom: 1px solid rgba(119, 141, 169, 0.3);
+        padding: 8px;
+    }
+    .description {
+        border-right: none;
+        border-bottom: none;
+        line-height: 1em;
+    }
+    .contact {
+        gap: 8px;
+        padding: 36px 48px;
+    }
+    .contact>p {
+        margin: 16px 0;
+        font-size: 22px;
+    }
+    .tel p, .mail p {
+        margin: 0;
+        font-size: 14px;
+    }
+    .footer {
+        gap: 4px;
+        height: 96px;
+        padding: 20px 24px;
+    }
+    .footer p {
+        font-size: 10px;
+    }
+}
